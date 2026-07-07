@@ -1,0 +1,15 @@
+aside {
+    width: 260px;
+    background: #0f172a;
+    color: white;
+}
+
+aside nav div {
+    cursor: pointer;
+    border-radius: 8px;
+    margin: 2px 8px;
+}
+
+aside nav div:hover {
+    background: rgba(255,255,255,.08);
+}

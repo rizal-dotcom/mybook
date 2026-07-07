@@ -1,0 +1,10 @@
+@import "./variables.css";
+@import "./theme.css";
+@import "./sidebar.css";
+@import "./navbar.css";
+@import "./dashboard.css";
+@import "./table.css";
+@import "./form.css";
+@import "./button.css";
+
+@import "tailwindcss";
